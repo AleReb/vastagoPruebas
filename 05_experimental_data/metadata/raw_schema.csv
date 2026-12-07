@@ -1,0 +1,11 @@
+field,unit,description
+sensor_id,,Sensor identifier
+test_id,,Unique test identifier
+replicate_id,,Independent run
+button_enabled,,Button configuration
+target_force_N,N,Nominal force
+measured_force_N,N,Machine force
+temperature_C,C,Measured temperature
+elapsed_time_ms,ms,Elapsed time
+adc_raw,counts,Original ADC output
+test_phase,,Loading hold unloading recovery
