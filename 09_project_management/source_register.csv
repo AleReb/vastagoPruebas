@@ -1,0 +1,5 @@
+source_id,source_name,category,repository_path,status,summary
+SRC-001,Diseños Experimentales Todos.xlsx,experimental_design,01_experimental_design/previous_experiments/,reviewed_binary_pending,Seis hojas de diseño; matriz CB/SB a 36 C y 240 s
+SRC-002,Sensor 1.jpeg,hardware,02_hardware/sensors/,binary_pending,Fotografía de sensor 1
+SRC-003,Sensor 2.jpeg,hardware,02_hardware/sensors/,binary_pending,Fotografía de sensor 2
+SRC-004,Sensor 3.jpeg,hardware,02_hardware/sensors/,binary_pending,Fotografía de sensor 3

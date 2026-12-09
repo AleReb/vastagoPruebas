@@ -1,0 +1,15 @@
+week,activity,hours
+1,"Revisión de antecedentes y diseño",6
+1,"Montaje, ADC y validación instrumental",8
+1,"Registro y trazabilidad",4
+2,"Piloto de tres sensores, cero y fuerza mínima",10
+2,"Validación de adquisición y estabilidad térmica",6
+2,"Ajuste y cierre del protocolo",2
+3,"Primera réplica CB/SB de los tres sensores (48 registros)",12
+3,"Control de calidad y procesamiento preliminar",6
+4,"Segunda y tercera réplica (96 registros)",15
+4,"Control de calidad y respaldo",3
+5,"Repetición de fallos y ensayos complementarios prioritarios",8
+5,"Análisis de repetibilidad, sensibilidad, deriva y botón",10
+6,"Calibración y validación independiente",8
+6,"Informe, gráficos y consolidación de repositorio",10

@@ -1,0 +1,2 @@
+# Gestión de antecedentes
+Cada nueva carpeta o repositorio se inventaría en source_register.csv: ID, origen, fecha/versión o commit, ruta, estado, resumen y relación con experimentos. Conservar originales sin sobrescribir; separar código, hardware, datos y documentación. Revisar credenciales, datos personales, licencias y autorización de publicación antes de copiar contenido al repositorio público. Los antecedentes externos aún no han sido entregados.
