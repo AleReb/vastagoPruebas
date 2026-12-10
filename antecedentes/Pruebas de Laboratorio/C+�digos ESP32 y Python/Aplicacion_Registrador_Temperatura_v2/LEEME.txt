@@ -1,0 +1,28 @@
+APLICACION DE CONTROL Y REGISTRO DE PRUEBAS
+
+Ejecute Registrador_Temperatura.exe desde esta carpeta. No mueva el EXE
+fuera de la carpeta porque necesita la carpeta _internal.
+
+CONEXION
+1. Conecte la ESP32 por USB.
+2. Presione Actualizar puertos.
+3. Seleccione el puerto detectado en la lista o escriba manualmente COMx.
+4. Use 115200 baudios y presione Conectar.
+
+CONTROL DE TEMPERATURA
+- Ingrese el objetivo y presione Enviar temperatura.
+- Presione Activar control para enviar START.
+- Presione Detener control para enviar STOP.
+
+TOMA DE DATOS
+- Ingrese la duracion en segundos y un nombre para el archivo.
+- Presione Iniciar muestreo.
+- El muestreo envia RESET, que reinicia el reloj del ESP32.
+- Al terminar, la aplicacion cierra el archivo, pero NO envia STOP:
+  el control de temperatura continua funcionando.
+- Presione Detener muestreo si desea terminar antes.
+
+Los archivos CSV se guardan en datos_pruebas y usan punto y coma (;).
+Cada archivo contiene fecha_hora, s, pr, tp, sp, pwm y la linea original.
+
+La aplicacion incluye tambien el codigo fuente y requirements.txt.
